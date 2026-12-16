@@ -1,0 +1,8 @@
+# local ignores - nicolas-l11
+node_modules/
+dist/
+.env.*.local
+Thumbs.db
+build/
+*.swo
+tmp/
